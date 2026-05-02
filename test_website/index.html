@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Byron Capulong - CS Student | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">BC</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="accent">WASSUP</span>
+                <br/>
+                I'm Byron Capulong
+            </h1>
+            <p class="hero-subtitle">Third Year CS Student | Code Architect | Creative Developer</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">See My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-grid"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a third-year computer science student obsessed with building elegant solutions to complex problems. 
+                        I thrive at the intersection of design and engineering, crafting experiences that are both beautiful and performant.
+                    </p>
+                    <p>
+                        Whether I'm architecting system designs, optimizing algorithms, or crafting pixel-perfect interfaces, 
+                        I bring the same intensity and passion to everything I do. My goal is to create tech that doesn't just work—it inspires.
+                    </p>
+                    <div class="badges">
+                        <span class="badge">Full Stack Developer</span>
+                        <span class="badge">UI/UX Enthusiast</span>
+                        <span class="badge">Algorithm Nerd</span>
+                        <span class="badge">Open Source Contributor</span>
+                    </div>
+                </div>
+                <div class="stats">
+                    <div class="stat-card">
+                        <h3>50+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>3+</h3>
+                        <p>Years of Code</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>10+</h3>
+                        <p>Tech Skills</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>AI Chat Engine</h3>
+                        <span class="project-tag">AI/ML</span>
+                    </div>
+                    <p>
+                        Built a conversational AI system using transformer models and real-time streaming. 
+                        Achieved 95% accuracy on user intent classification.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech">Python</span>
+                        <span class="tech">PyTorch</span>
+                        <span class="tech">FastAPI</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Distributed Cache System</h3>
+                        <span class="project-tag">Systems</span>
+                    </div>
+                    <p>
+                        High-performance distributed caching layer supporting millions of requests/sec. 
+                        Implemented using Rust with async I/O and custom memory management.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech">Rust</span>
+                        <span class="tech">Redis Protocol</span>
+                        <span class="tech">gRPC</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Real-Time Dashboard</h3>
+                        <span class="project-tag">Frontend</span>
+                    </div>
+                    <p>
+                        Interactive data visualization dashboard with WebSocket real-time updates. 
+                        Rendered 10k+ data points smoothly with custom visualization engine.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech">React</span>
+                        <span class="tech">D3.js</span>
+                        <span class="tech">WebSocket</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Compiler Implementation</h3>
+                        <span class="project-tag">Backend</span>
+                    </div>
+                    <p>
+                        Full compiler stack with lexer, parser, AST generation, and optimization passes. 
+                        Implemented register allocation and JIT compilation techniques.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech">C++</span>
+                        <span class="tech">LLVM</span>
+                        <span class="tech">Parser Gen</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Neural Network Visualizer</h3>
+                        <span class="project-tag">Visualization</span>
+                    </div>
+                    <p>
+                        3D interactive visualization of neural network training in real-time. 
+                        Educational tool for understanding deep learning concepts.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech">Three.js</span>
+                        <span class="tech">TensorFlow</span>
+                        <span class="tech">WebGL</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Mobile AR Platform</h3>
+                        <span class="project-tag">AR/Mobile</span>
+                    </div>
+                    <p>
+                        Cross-platform AR app for placing 3D objects in real-world environments. 
+                        Integrated with ARCore/ARKit with gesture recognition.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech">Flutter</span>
+                        <span class="tech">Dart</span>
+                        <span class="tech">ARCore</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Arsenal</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">JavaScript</span>
+                        <span class="skill-item">Rust</span>
+                        <span class="skill-item">C++</span>
+                        <span class="skill-item">Java</span>
+                        <span class="skill-item">SQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">React</span>
+                        <span class="skill-item">Vue.js</span>
+                        <span class="skill-item">TypeScript</span>
+                        <span class="skill-item">Tailwind CSS</span>
+                        <span class="skill-item">D3.js</span>
+                        <span class="skill-item">Three.js</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">Node.js</span>
+                        <span class="skill-item">FastAPI</span>
+                        <span class="skill-item">PostgreSQL</span>
+                        <span class="skill-item">MongoDB</span>
+                        <span class="skill-item">Docker</span>
+                        <span class="skill-item">Kubernetes</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Specializations</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">Machine Learning</span>
+                        <span class="skill-item">System Design</span>
+                        <span class="skill-item">Algorithms</span>
+                        <span class="skill-item">Cloud Architecture</span>
+                        <span class="skill-item">DevOps</span>
+                        <span class="skill-item">Web Performance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Build Something</h2>
+            <p class="contact-subtitle">Got an idea? Let's talk.</p>
+            <div class="contact-links">
+                <a href="mailto:byron@example.com" class="contact-link">Email Me</a>
+                <a href="#" class="contact-link">GitHub</a>
+                <a href="#" class="contact-link">LinkedIn</a>
+                <a href="#" class="contact-link">Twitter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Byron Capulong. Crafted with code and passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
